@@ -13,4 +13,4 @@ show score- will show the moves and score of the game durring the game is playin
 show time- will show the rest of time that remaining.
 paint - paint the whole graph by data that send to it by play filled
 
-(<a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up1/q0nlmwzmnhym.png" border="0" alt="standats" /></a>)
+<a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up1/q0nlmwzmnhym.png" border="0" alt="standats" /></a>
