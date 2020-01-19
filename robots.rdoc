@@ -1,0 +1,12 @@
+the robot class repressents the robot .
+
+the class init robot by the server.
+
+the filleds : 
+src and dest of the robot , value  , id , and speed and pos of the current robot .
+
+function: 
+robot - initilize the filleds from jsonobject that got from the server
+to the clas has getters and setters.
+
+<a href="http://www.up2me.co.il/v.php?file=84953489.jpg"><img src="http://www.up2me.co.il/thumbs/84953489.jpg" alt="Up2Me העלאת תמונות"  border="0" /></a>
