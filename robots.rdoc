@@ -1,5 +1,5 @@
 the robot class repressents the robot .
-
+the class implemetns the robot interface
 the class init robot by the server.
 
 the filleds : 
