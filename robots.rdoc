@@ -10,4 +10,4 @@ robot - initilize the filleds from jsonobject that got from the server
 to the clas has getters and setters.
 
 
-.co.il/v.php?file=84953489.jpg"><img src="http://www.up2me.co.il/thumbs/84953489.jpg" 
+><img src="http://www.up2me.co.il/thumbs/84953489.jpg" 
