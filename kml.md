@@ -11,3 +11,4 @@ save(String fileName)- this function save to a file of kml has created.
 setFruits(String time)-set the fruits on the right place on the grpah
 setBots(String time)- set the robots on the right place on the grpah.
 
+a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up1/ugttwwyymye5.png" border="0" alt="kml" /></a>
