@@ -30,3 +30,7 @@ Input :
 <a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up3/3qzjckymwdm0.png" border="0" alt="screen" /></a>
 
 <a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up3/m21mzmoytmjy.png" border="0" alt="graph 1" /></a>
+
+
+Grades:
+<a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up3/mcdktzty2r5n.png" border="0" alt="grades" /></a>
