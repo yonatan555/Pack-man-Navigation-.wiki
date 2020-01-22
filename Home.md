@@ -20,6 +20,7 @@ the game will run between 30-60 sec ,until it over then will show the score and 
 
 _**Example**_
 
+
 graph:
 <a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up1/m2zk1gn3nzyg.png" border="0" alt="the grpah" /></a>
 
@@ -29,8 +30,9 @@ Actions monitor:
 Input :
 <a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up3/3qzjckymwdm0.png" border="0" alt="screen" /></a>
 
+new menu:![](<a href="http://www.up2me.co.il/v.php?file=55812009.png"><img src="http://www.up2me.co.il/thumbs/55812009.png" alt="Up2Me העלאת תמונות"  border="0" /></a>)
+
+
 <a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up3/m21mzmoytmjy.png" border="0" alt="graph 1" /></a>
 
 
-Grades:
-<a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up3/mcdktzty2r5n.png" border="0" alt="grades" /></a>
