@@ -2,7 +2,7 @@ the fruits class repressents the fruits .
 the class implemetns the fruits interface
 the class init robot by the server.
 
-the filleds : src and dest of the fruits, value , type(banna or apple),edge that fruits is on at, and pos of the current fruit.
+the filleds : src and dest of the fruits, value,(tag--for ex4) , type(banna or apple),edge that fruits is on at, and pos of the current fruit.
 
 function: fruit- initilize the filleds from jsonobject that got from the server to the clas has getters and setters.
 
